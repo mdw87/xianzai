@@ -6,7 +6,18 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CAFEBABE000000000000000D /* XianZaiWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CAFEBABE0000000000000001 /* XianZaiWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
+		CAFEBABE000000000000000B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E230942E30098B440021772F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CAFEBABE0000000000000004;
+			remoteInfo = XianZaiWidgetExtension;
+		};
 		E230944430098B460021772F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = E230942E30098B440021772F /* Project object */;
@@ -23,13 +34,51 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		CAFEBABE000000000000000E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CAFEBABE000000000000000D /* XianZaiWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		CAFEBABE0000000000000001 /* XianZaiWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = XianZaiWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		E230943630098B440021772F /* XianZai.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = XianZai.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E230944330098B460021772F /* XianZaiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = XianZaiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E230944D30098B460021772F /* XianZaiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = XianZaiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CAFEBABE000000000000000F /* Exceptions for "XianZaiWidget" folder in "XianZaiWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CAFEBABE0000000000000004 /* XianZaiWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		CAFEBABE0000000000000002 /* XianZaiWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CAFEBABE000000000000000F /* Exceptions for "XianZaiWidget" folder in "XianZaiWidgetExtension" target */,
+			);
+			path = XianZaiWidget;
+			sourceTree = "<group>";
+		};
+		CAFEBABE0000000000000003 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
 		E230943830098B440021772F /* XianZai */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = XianZai;
@@ -48,6 +97,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		CAFEBABE0000000000000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E230943330098B440021772F /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -76,6 +132,8 @@
 			isa = PBXGroup;
 			children = (
 				E230943830098B440021772F /* XianZai */,
+				CAFEBABE0000000000000003 /* Shared */,
+				CAFEBABE0000000000000002 /* XianZaiWidget */,
 				E230944630098B460021772F /* XianZaiTests */,
 				E230945030098B460021772F /* XianZaiUITests */,
 				E230943730098B440021772F /* Products */,
@@ -86,6 +144,7 @@
 			isa = PBXGroup;
 			children = (
 				E230943630098B440021772F /* XianZai.app */,
+				CAFEBABE0000000000000001 /* XianZaiWidgetExtension.appex */,
 				E230944330098B460021772F /* XianZaiTests.xctest */,
 				E230944D30098B460021772F /* XianZaiUITests.xctest */,
 			);
@@ -95,6 +154,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		CAFEBABE0000000000000004 /* XianZaiWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CAFEBABE0000000000000008 /* Build configuration list for PBXNativeTarget "XianZaiWidgetExtension" */;
+			buildPhases = (
+				CAFEBABE0000000000000005 /* Sources */,
+				CAFEBABE0000000000000006 /* Frameworks */,
+				CAFEBABE0000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CAFEBABE0000000000000002 /* XianZaiWidget */,
+				CAFEBABE0000000000000003 /* Shared */,
+			);
+			name = XianZaiWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = XianZaiWidgetExtension;
+			productReference = CAFEBABE0000000000000001 /* XianZaiWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		E230943530098B440021772F /* XianZai */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = E230945730098B460021772F /* Build configuration list for PBXNativeTarget "XianZai" */;
@@ -102,12 +184,15 @@
 				E230943230098B440021772F /* Sources */,
 				E230943330098B440021772F /* Frameworks */,
 				E230943430098B440021772F /* Resources */,
+				CAFEBABE000000000000000E /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				CAFEBABE000000000000000C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
+				CAFEBABE0000000000000003 /* Shared */,
 				E230943830098B440021772F /* XianZai */,
 			);
 			name = XianZai;
@@ -201,6 +286,7 @@
 			projectRoot = "";
 			targets = (
 				E230943530098B440021772F /* XianZai */,
+				CAFEBABE0000000000000004 /* XianZaiWidgetExtension */,
 				E230944230098B460021772F /* XianZaiTests */,
 				E230944C30098B460021772F /* XianZaiUITests */,
 			);
@@ -208,6 +294,13 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		CAFEBABE0000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E230943430098B440021772F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -232,6 +325,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		CAFEBABE0000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E230943230098B440021772F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -256,6 +356,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		CAFEBABE000000000000000C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CAFEBABE0000000000000004 /* XianZaiWidgetExtension */;
+			targetProxy = CAFEBABE000000000000000B /* PBXContainerItemProxy */;
+		};
 		E230944530098B460021772F /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = E230943530098B440021772F /* XianZai */;
@@ -269,6 +374,64 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		CAFEBABE0000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A9H7T68HKR;
+				CODE_SIGN_ENTITLEMENTS = XianZaiWidget/XianZaiWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = XianZaiWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XianZai;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = co.bloomsoftware.XianZai.XianZaiWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CAFEBABE000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A9H7T68HKR;
+				CODE_SIGN_ENTITLEMENTS = XianZaiWidget/XianZaiWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = XianZaiWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XianZai;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = co.bloomsoftware.XianZai.XianZaiWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		E230945530098B460021772F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -395,11 +558,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = XianZai/XianZai.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = A9H7T68HKR;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is only used on-device to compute sunrise and sunset, so the widget's sky matches your day.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -427,11 +592,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = XianZai/XianZai.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = A9H7T68HKR;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is only used on-device to compute sunrise and sunset, so the widget's sky matches your day.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -541,6 +708,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		CAFEBABE0000000000000008 /* Build configuration list for PBXNativeTarget "XianZaiWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CAFEBABE0000000000000009 /* Debug */,
+				CAFEBABE000000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		E230943130098B440021772F /* Build configuration list for PBXProject "XianZai" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
